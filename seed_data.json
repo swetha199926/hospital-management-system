@@ -1,0 +1,1106 @@
+{
+  "users": [
+    {
+      "user_id": 1.0,
+      "username": "admin",
+      "password": "admin123",
+      "full_name": "System Admin",
+      "role": "Admin",
+      "department": "Administration"
+    },
+    {
+      "user_id": 2.0,
+      "username": "reception",
+      "password": "reception123",
+      "full_name": "Priya Sharma",
+      "role": "Receptionist",
+      "department": "Reception"
+    },
+    {
+      "user_id": 3.0,
+      "username": "doctor",
+      "password": "doctor123",
+      "full_name": "Dr. Priya Reddy",
+      "role": "Doctor",
+      "department": "Medical"
+    },
+    {
+      "user_id": 4.0,
+      "username": "lab",
+      "password": "lab123",
+      "full_name": "Ramesh Kumar",
+      "role": "Lab Technician",
+      "department": "Laboratory"
+    },
+    {
+      "user_id": 5.0,
+      "username": "pharmacy",
+      "password": "pharmacy123",
+      "full_name": "Anita Verma",
+      "role": "Pharmacist",
+      "department": "Pharmacy"
+    },
+    {
+      "user_id": 6.0,
+      "username": "billing",
+      "password": "billing123",
+      "full_name": "Suresh Patel",
+      "role": "Billing Staff",
+      "department": "Billing"
+    }
+  ],
+  "patients": [
+    {
+      "patient_id": 1.0,
+      "name": "Rahul Sharma",
+      "age": 25.0,
+      "gender": "Male",
+      "phone": "9876543210",
+      "blood_group": "O+",
+      "address": null,
+      "admission_date": "2026-12-17",
+      "status": "Discharged"
+    },
+    {
+      "patient_id": 2.0,
+      "name": "siri",
+      "age": 15.0,
+      "gender": "Female",
+      "phone": "656565685655",
+      "blood_group": "A+",
+      "address": "2-55-1/A",
+      "admission_date": "2026-12-18",
+      "status": "Admitted"
+    },
+    {
+      "patient_id": 3.0,
+      "name": "latha",
+      "age": 58.0,
+      "gender": "Female",
+      "phone": "872972",
+      "blood_group": "O+",
+      "address": "hyderabad",
+      "admission_date": "2026-12-18",
+      "status": "Admitted"
+    },
+    {
+      "patient_id": 4.0,
+      "name": "Ananya Reddy",
+      "age": 28.0,
+      "gender": "Female",
+      "phone": "9876543211",
+      "blood_group": "B+",
+      "address": "Hyderabad",
+      "admission_date": "2026-12-18",
+      "status": "Admitted"
+    },
+    {
+      "patient_id": 5.0,
+      "name": "\u3010entity-Vikram Singh\u00a6canonical_name=Vikram Singh\u3011",
+      "age": 45.0,
+      "gender": "Male",
+      "phone": "9876543212",
+      "blood_group": "O+",
+      "address": "Delhi",
+      "admission_date": "2026-12-18",
+      "status": "Admitted"
+    },
+    {
+      "patient_id": 6.0,
+      "name": "Sneha Patel",
+      "age": 32.0,
+      "gender": "Female",
+      "phone": "9876543213",
+      "blood_group": "A+",
+      "address": "Mumbai",
+      "admission_date": "2026-12-18",
+      "status": "Admitted"
+    },
+    {
+      "patient_id": 7.0,
+      "name": "Arjun Kumar",
+      "age": 19.0,
+      "gender": "Male",
+      "phone": "9876543214",
+      "blood_group": "AB+",
+      "address": "Chennai",
+      "admission_date": "2026-12-18",
+      "status": "Discharged"
+    },
+    {
+      "patient_id": 8.0,
+      "name": "Meera Nair",
+      "age": 60.0,
+      "gender": "Female",
+      "phone": "9876543215",
+      "blood_group": "O-",
+      "address": "Kochi",
+      "admission_date": "2026-12-18",
+      "status": "Admitted"
+    },
+    {
+      "patient_id": 9.0,
+      "name": "\u3010entity-Kiran Rao\u00a6canonical_name=Kiran Rao\u3011",
+      "age": 38.0,
+      "gender": "Male",
+      "phone": "9876543216",
+      "blood_group": "B-",
+      "address": "Bangalore",
+      "admission_date": "2026-12-18",
+      "status": "Admitted"
+    },
+    {
+      "patient_id": 10.0,
+      "name": "loki",
+      "age": 18.0,
+      "gender": "Male",
+      "phone": "8099989695",
+      "blood_group": "B+",
+      "address": "chintal basti chintu ke ghar ke passmehii",
+      "admission_date": "2026-12-18",
+      "status": "Discharged"
+    },
+    {
+      "patient_id": 11.0,
+      "name": "\u3010entity-Rahul Sharma\u00a6canonical_name=Rahul Sharma\u3011",
+      "age": 25.0,
+      "gender": "Male",
+      "phone": "9876543210",
+      "blood_group": "O+",
+      "address": "Hyderabad",
+      "admission_date": "2026-12-21",
+      "status": "Admitted"
+    },
+    {
+      "patient_id": 12.0,
+      "name": "Ananya Reddy",
+      "age": 28.0,
+      "gender": "Female",
+      "phone": "9876543211",
+      "blood_group": "B+",
+      "address": "Hyderabad",
+      "admission_date": "2026-12-21",
+      "status": "Admitted"
+    },
+    {
+      "patient_id": 13.0,
+      "name": "\u3010entity-Vikram Singh\u00a6canonical_name=Vikram Singh\u3011",
+      "age": 45.0,
+      "gender": "Male",
+      "phone": "9876543212",
+      "blood_group": "O+",
+      "address": "Delhi",
+      "admission_date": "2026-12-21",
+      "status": "Admitted"
+    },
+    {
+      "patient_id": 14.0,
+      "name": "Sneha Patel",
+      "age": 32.0,
+      "gender": "Female",
+      "phone": "9876543213",
+      "blood_group": "A+",
+      "address": "Mumbai",
+      "admission_date": "2026-12-21",
+      "status": "Admitted"
+    },
+    {
+      "patient_id": 15.0,
+      "name": "Arjun Kumar",
+      "age": 19.0,
+      "gender": "Male",
+      "phone": "9876543214",
+      "blood_group": "AB+",
+      "address": "Chennai",
+      "admission_date": "2026-12-21",
+      "status": "Discharged"
+    },
+    {
+      "patient_id": 16.0,
+      "name": "Meera Nair",
+      "age": 60.0,
+      "gender": "Female",
+      "phone": "9876543215",
+      "blood_group": "O-",
+      "address": "Kochi",
+      "admission_date": "2026-12-21",
+      "status": "Admitted"
+    },
+    {
+      "patient_id": 17.0,
+      "name": "\u3010entity-Kiran Rao\u00a6canonical_name=Kiran Rao\u3011",
+      "age": 38.0,
+      "gender": "Male",
+      "phone": "9876543216",
+      "blood_group": "B-",
+      "address": "Bangalore",
+      "admission_date": "2026-12-21",
+      "status": "Admitted"
+    },
+    {
+      "patient_id": 18.0,
+      "name": "Divya Sri",
+      "age": 24.0,
+      "gender": "Female",
+      "phone": "9876543217",
+      "blood_group": "A-",
+      "address": "Vijayawada",
+      "admission_date": "2026-12-21",
+      "status": "Admitted"
+    },
+    {
+      "patient_id": 19.0,
+      "name": "Mohammed Ali",
+      "age": 52.0,
+      "gender": "Male",
+      "phone": "9876543218",
+      "blood_group": "AB-",
+      "address": "Hyderabad",
+      "admission_date": "2026-12-21",
+      "status": "Admitted"
+    },
+    {
+      "patient_id": 20.0,
+      "name": "Lakshmi Devi",
+      "age": 67.0,
+      "gender": "Female",
+      "phone": "9876543219",
+      "blood_group": "O+",
+      "address": "Warangal",
+      "admission_date": "2026-12-21",
+      "status": "Discharged"
+    }
+  ],
+  "doctors": [
+    {
+      "doctor_id": 3.0,
+      "name": "Dr.Krishna reddy",
+      "specialization": "Orthopedic",
+      "phone": "6985666",
+      "email": "fygt2112@gmail.com",
+      "experience": 5.0,
+      "consultation_fee": 1000.0
+    },
+    {
+      "doctor_id": 4.0,
+      "name": "Dr.Radhika",
+      "specialization": "General Physician",
+      "phone": "665658982",
+      "email": "fygt2112@gmail.com",
+      "experience": 3.0,
+      "consultation_fee": 1000.0
+    },
+    {
+      "doctor_id": 6.0,
+      "name": "Dr. Amit Verma",
+      "specialization": "Neurologist",
+      "phone": "9123456781",
+      "email": "amit@hospital.com",
+      "experience": 12.0,
+      "consultation_fee": 1000.0
+    },
+    {
+      "doctor_id": 7.0,
+      "name": "Dr. Sara Khan",
+      "specialization": "Pediatrician",
+      "phone": "9123456782",
+      "email": "sara@hospital.com",
+      "experience": 6.0,
+      "consultation_fee": 600.0
+    },
+    {
+      "doctor_id": 8.0,
+      "name": "Dr. Rohit Mehta",
+      "specialization": "Orthopedic",
+      "phone": "9123456783",
+      "email": "rohit@hospital.com",
+      "experience": 10.0,
+      "consultation_fee": 900.0
+    },
+    {
+      "doctor_id": 9.0,
+      "name": "Dr. Kavya Iyer",
+      "specialization": "Dermatologist",
+      "phone": "9123456784",
+      "email": "kavya@hospital.com",
+      "experience": 5.0,
+      "consultation_fee": 700.0
+    },
+    {
+      "doctor_id": 10.0,
+      "name": "Dr. John Mathew",
+      "specialization": "General Physician",
+      "phone": "9123456785",
+      "email": "john@hospital.com",
+      "experience": 15.0,
+      "consultation_fee": 500.0
+    },
+    {
+      "doctor_id": 11.0,
+      "name": "Dr. Priya Reddy",
+      "specialization": "Cardiologist",
+      "phone": "9123456780",
+      "email": "priya@hospital.com",
+      "experience": 8.0,
+      "consultation_fee": 800.0
+    },
+    {
+      "doctor_id": 12.0,
+      "name": "Dr. Amit Verma",
+      "specialization": "Neurologist",
+      "phone": "9123456781",
+      "email": "amit@hospital.com",
+      "experience": 12.0,
+      "consultation_fee": 1000.0
+    },
+    {
+      "doctor_id": 13.0,
+      "name": "Dr. Sara Khan",
+      "specialization": "Pediatrician",
+      "phone": "9123456782",
+      "email": "sara@hospital.com",
+      "experience": 6.0,
+      "consultation_fee": 600.0
+    },
+    {
+      "doctor_id": 14.0,
+      "name": "Dr. Rohit Mehta",
+      "specialization": "Orthopedic",
+      "phone": "9123456783",
+      "email": "rohit@hospital.com",
+      "experience": 10.0,
+      "consultation_fee": 900.0
+    },
+    {
+      "doctor_id": 15.0,
+      "name": "Dr. Kavya Iyer",
+      "specialization": "Dermatologist",
+      "phone": "9123456784",
+      "email": "kavya@hospital.com",
+      "experience": 5.0,
+      "consultation_fee": 700.0
+    },
+    {
+      "doctor_id": 16.0,
+      "name": "Dr. John Mathew",
+      "specialization": "General Physician",
+      "phone": "9123456785",
+      "email": "john@hospital.com",
+      "experience": 15.0,
+      "consultation_fee": 500.0
+    },
+    {
+      "doctor_id": 17.0,
+      "name": "Dr. Neha Gupta",
+      "specialization": "Gynecologist",
+      "phone": "9123456786",
+      "email": "neha@hospital.com",
+      "experience": 9.0,
+      "consultation_fee": 850.0
+    },
+    {
+      "doctor_id": 18.0,
+      "name": "Dr. Sanjay Kumar",
+      "specialization": "Cardiologist",
+      "phone": "9123456787",
+      "email": "sanjay@hospital.com",
+      "experience": 14.0,
+      "consultation_fee": 1200.0
+    }
+  ],
+  "appointments": [
+    {
+      "appointment_id": 1.0,
+      "patient_id": 1.0,
+      "doctor_id": 3.0,
+      "appointment_date": "2026-12-18",
+      "appointment_time": "0:18:00",
+      "reason": "",
+      "status": "Scheduled"
+    },
+    {
+      "appointment_id": 2.0,
+      "patient_id": 1.0,
+      "doctor_id": 3.0,
+      "appointment_date": "2026-12-18",
+      "appointment_time": "0:18:00",
+      "reason": "physiotherapy",
+      "status": "Cancelled"
+    },
+    {
+      "appointment_id": 3.0,
+      "patient_id": 2.0,
+      "doctor_id": 4.0,
+      "appointment_date": "2026-12-25",
+      "appointment_time": "12:18:00",
+      "reason": "viral fever",
+      "status": "Scheduled"
+    },
+    {
+      "appointment_id": 4.0,
+      "patient_id": 10.0,
+      "doctor_id": 4.0,
+      "appointment_date": "2026-12-18",
+      "appointment_time": "15:34:00",
+      "reason": "legs fractured",
+      "status": "Scheduled"
+    },
+    {
+      "appointment_id": 5.0,
+      "patient_id": 1.0,
+      "doctor_id": 11.0,
+      "appointment_date": "2026-12-21",
+      "appointment_time": "10:00:00",
+      "reason": "Chest pain checkup",
+      "status": "Scheduled"
+    },
+    {
+      "appointment_id": 6.0,
+      "patient_id": 4.0,
+      "doctor_id": 16.0,
+      "appointment_date": "2026-12-21",
+      "appointment_time": "10:30:00",
+      "reason": "Fever and cold",
+      "status": "Scheduled"
+    },
+    {
+      "appointment_id": 7.0,
+      "patient_id": 5.0,
+      "doctor_id": 14.0,
+      "appointment_date": "2026-12-21",
+      "appointment_time": "11:00:00",
+      "reason": "Knee pain",
+      "status": "Scheduled"
+    },
+    {
+      "appointment_id": 8.0,
+      "patient_id": 6.0,
+      "doctor_id": 15.0,
+      "appointment_date": "2026-12-21",
+      "appointment_time": "11:30:00",
+      "reason": "Skin allergy",
+      "status": "Scheduled"
+    },
+    {
+      "appointment_id": 9.0,
+      "patient_id": 8.0,
+      "doctor_id": 13.0,
+      "appointment_date": "2026-12-21",
+      "appointment_time": "12:00:00",
+      "reason": "Child vaccination",
+      "status": "Scheduled"
+    },
+    {
+      "appointment_id": 10.0,
+      "patient_id": 9.0,
+      "doctor_id": 12.0,
+      "appointment_date": "2026-12-21",
+      "appointment_time": "12:30:00",
+      "reason": "Headache and migraine",
+      "status": "Scheduled"
+    },
+    {
+      "appointment_id": 11.0,
+      "patient_id": 1.0,
+      "doctor_id": 11.0,
+      "appointment_date": "2026-12-21",
+      "appointment_time": "10:00:00",
+      "reason": "Chest pain checkup",
+      "status": "Scheduled"
+    },
+    {
+      "appointment_id": 12.0,
+      "patient_id": 4.0,
+      "doctor_id": 16.0,
+      "appointment_date": "2026-12-21",
+      "appointment_time": "10:30:00",
+      "reason": "Fever and cold",
+      "status": "Scheduled"
+    },
+    {
+      "appointment_id": 13.0,
+      "patient_id": 5.0,
+      "doctor_id": 14.0,
+      "appointment_date": "2026-12-21",
+      "appointment_time": "11:00:00",
+      "reason": "Knee pain",
+      "status": "Scheduled"
+    },
+    {
+      "appointment_id": 14.0,
+      "patient_id": 6.0,
+      "doctor_id": 15.0,
+      "appointment_date": "2026-12-21",
+      "appointment_time": "11:30:00",
+      "reason": "Skin allergy",
+      "status": "Scheduled"
+    },
+    {
+      "appointment_id": 15.0,
+      "patient_id": 8.0,
+      "doctor_id": 13.0,
+      "appointment_date": "2026-12-21",
+      "appointment_time": "12:00:00",
+      "reason": "Child vaccination",
+      "status": "Scheduled"
+    },
+    {
+      "appointment_id": 16.0,
+      "patient_id": 9.0,
+      "doctor_id": 12.0,
+      "appointment_date": "2026-12-21",
+      "appointment_time": "12:30:00",
+      "reason": "Headache and migraine",
+      "status": "Scheduled"
+    }
+  ],
+  "prescriptions": [
+    {
+      "prescription_id": 1.0,
+      "patient_id": 1.0,
+      "doctor_id": 3.0,
+      "medicine": "Dolo650",
+      "dosage": "after eating ,morning and evening",
+      "duration": "3days",
+      "prescription_date": "2026-12-18"
+    },
+    {
+      "prescription_id": 2.0,
+      "patient_id": 3.0,
+      "doctor_id": 4.0,
+      "medicine": "Dolo650",
+      "dosage": "after eating ,morning and evening",
+      "duration": "3days",
+      "prescription_date": "2026-12-18"
+    },
+    {
+      "prescription_id": 3.0,
+      "patient_id": 3.0,
+      "doctor_id": 4.0,
+      "medicine": "Dolo650",
+      "dosage": "after eating ,morning and evening",
+      "duration": "3days",
+      "prescription_date": "2026-12-18"
+    },
+    {
+      "prescription_id": 4.0,
+      "patient_id": 1.0,
+      "doctor_id": 11.0,
+      "medicine": "Paracetamol 500mg",
+      "dosage": "1-0-1 after food",
+      "duration": "5 days",
+      "prescription_date": "2026-12-21"
+    },
+    {
+      "prescription_id": 5.0,
+      "patient_id": 6.0,
+      "doctor_id": 15.0,
+      "medicine": "Cetirizine 10mg",
+      "dosage": "0-0-1 night",
+      "duration": "3 days",
+      "prescription_date": "2026-12-21"
+    },
+    {
+      "prescription_id": 6.0,
+      "patient_id": 5.0,
+      "doctor_id": 14.0,
+      "medicine": "Ibuprofen 400mg",
+      "dosage": "1-1-1 after food",
+      "duration": "7 days",
+      "prescription_date": "2026-12-21"
+    },
+    {
+      "prescription_id": 7.0,
+      "patient_id": 1.0,
+      "doctor_id": 11.0,
+      "medicine": "Paracetamol 500mg",
+      "dosage": "1-0-1 after food",
+      "duration": "5 days",
+      "prescription_date": "2026-12-21"
+    },
+    {
+      "prescription_id": 8.0,
+      "patient_id": 6.0,
+      "doctor_id": 15.0,
+      "medicine": "Cetirizine 10mg",
+      "dosage": "0-0-1 night",
+      "duration": "3 days",
+      "prescription_date": "2026-12-21"
+    },
+    {
+      "prescription_id": 9.0,
+      "patient_id": 5.0,
+      "doctor_id": 14.0,
+      "medicine": "Ibuprofen 400mg",
+      "dosage": "1-1-1 after food",
+      "duration": "7 days",
+      "prescription_date": "2026-12-21"
+    }
+  ],
+  "lab_records": [
+    {
+      "lab_id": 1.0,
+      "patient_id": 2.0,
+      "test_name": "Blood Test",
+      "result": "normal",
+      "test_date": "2026-12-18",
+      "cost": 300.0
+    },
+    {
+      "lab_id": 2.0,
+      "patient_id": 10.0,
+      "test_name": "Blood Test",
+      "result": "",
+      "test_date": "2026-12-18",
+      "cost": 1500.0
+    },
+    {
+      "lab_id": 3.0,
+      "patient_id": 1.0,
+      "test_name": "Blood Test",
+      "result": "Normal",
+      "test_date": "2026-12-21",
+      "cost": 500.0
+    },
+    {
+      "lab_id": 4.0,
+      "patient_id": 8.0,
+      "test_name": "Sugar Test",
+      "result": "120 mg/dL",
+      "test_date": "2026-12-21",
+      "cost": 300.0
+    },
+    {
+      "lab_id": 5.0,
+      "patient_id": 5.0,
+      "test_name": "ECG",
+      "result": "Normal",
+      "test_date": "2026-12-21",
+      "cost": 800.0
+    },
+    {
+      "lab_id": 6.0,
+      "patient_id": 9.0,
+      "test_name": "X-Ray",
+      "result": "No fracture",
+      "test_date": "2026-12-21",
+      "cost": 600.0
+    },
+    {
+      "lab_id": 7.0,
+      "patient_id": 1.0,
+      "test_name": "Blood Test",
+      "result": "Normal",
+      "test_date": "2026-12-21",
+      "cost": 500.0
+    },
+    {
+      "lab_id": 8.0,
+      "patient_id": 8.0,
+      "test_name": "Sugar Test",
+      "result": "120 mg/dL",
+      "test_date": "2026-12-21",
+      "cost": 300.0
+    },
+    {
+      "lab_id": 9.0,
+      "patient_id": 5.0,
+      "test_name": "ECG",
+      "result": "Normal",
+      "test_date": "2026-12-21",
+      "cost": 800.0
+    },
+    {
+      "lab_id": 10.0,
+      "patient_id": 9.0,
+      "test_name": "X-Ray",
+      "result": "No fracture",
+      "test_date": "2026-12-21",
+      "cost": 600.0
+    }
+  ],
+  "pharmacy": [
+    {
+      "medicine_id": 1.0,
+      "medicine_name": "Paracetamol",
+      "stock": 160.0,
+      "price": 20.0,
+      "expiry_date": "2027-12-31"
+    },
+    {
+      "medicine_id": 2.0,
+      "medicine_name": "Amoxicillin",
+      "stock": 200.0,
+      "price": 150.0,
+      "expiry_date": "2026-06-30"
+    },
+    {
+      "medicine_id": 3.0,
+      "medicine_name": "vitamin C",
+      "stock": 50.0,
+      "price": 20.0,
+      "expiry_date": "2028-12-18"
+    },
+    {
+      "medicine_id": 4.0,
+      "medicine_name": "Cetirizine",
+      "stock": 200.0,
+      "price": 30.0,
+      "expiry_date": "2027-08-31"
+    },
+    {
+      "medicine_id": 5.0,
+      "medicine_name": "Metformin",
+      "stock": 20.0,
+      "price": 80.0,
+      "expiry_date": "2027-03-31"
+    },
+    {
+      "medicine_id": 6.0,
+      "medicine_name": "Vitamin D3",
+      "stock": 150.0,
+      "price": 250.0,
+      "expiry_date": "2026-12-31"
+    },
+    {
+      "medicine_id": 7.0,
+      "medicine_name": "Omeprazole",
+      "stock": 90.0,
+      "price": 60.0,
+      "expiry_date": "2027-05-31"
+    },
+    {
+      "medicine_id": 8.0,
+      "medicine_name": "Paracetamol 500mg",
+      "stock": 500.0,
+      "price": 20.0,
+      "expiry_date": "2027-12-31"
+    },
+    {
+      "medicine_id": 9.0,
+      "medicine_name": "Amoxicillin 250mg",
+      "stock": 200.0,
+      "price": 150.0,
+      "expiry_date": "2027-06-30"
+    },
+    {
+      "medicine_id": 10.0,
+      "medicine_name": "Cetirizine 10mg",
+      "stock": 300.0,
+      "price": 30.0,
+      "expiry_date": "2027-08-31"
+    },
+    {
+      "medicine_id": 11.0,
+      "medicine_name": "Metformin 500mg",
+      "stock": 250.0,
+      "price": 80.0,
+      "expiry_date": "2027-03-31"
+    },
+    {
+      "medicine_id": 12.0,
+      "medicine_name": "Omeprazole 20mg",
+      "stock": 180.0,
+      "price": 60.0,
+      "expiry_date": "2027-05-31"
+    },
+    {
+      "medicine_id": 13.0,
+      "medicine_name": "Vitamin D3",
+      "stock": 120.0,
+      "price": 250.0,
+      "expiry_date": "2027-11-30"
+    },
+    {
+      "medicine_id": 14.0,
+      "medicine_name": "Azithromycin 500mg",
+      "stock": 150.0,
+      "price": 180.0,
+      "expiry_date": "2027-04-30"
+    },
+    {
+      "medicine_id": 15.0,
+      "medicine_name": "Ibuprofen 400mg",
+      "stock": 220.0,
+      "price": 45.0,
+      "expiry_date": "2027-09-30"
+    },
+    {
+      "medicine_id": 16.0,
+      "medicine_name": "Aspirin 75mg",
+      "stock": 400.0,
+      "price": 25.0,
+      "expiry_date": "2027-10-31"
+    },
+    {
+      "medicine_id": 17.0,
+      "medicine_name": "Insulin Injection",
+      "stock": 80.0,
+      "price": 450.0,
+      "expiry_date": "2026-12-31"
+    },
+    {
+      "medicine_id": 18.0,
+      "medicine_name": "ORS Powder",
+      "stock": 350.0,
+      "price": 15.0,
+      "expiry_date": "2027-07-31"
+    },
+    {
+      "medicine_id": 19.0,
+      "medicine_name": "Cough Syrup",
+      "stock": 90.0,
+      "price": 110.0,
+      "expiry_date": "2027-02-28"
+    },
+    {
+      "medicine_id": 20.0,
+      "medicine_name": "Antiseptic Cream",
+      "stock": 140.0,
+      "price": 95.0,
+      "expiry_date": "2027-06-30"
+    },
+    {
+      "medicine_id": 21.0,
+      "medicine_name": "Dolo 650mg",
+      "stock": 600.0,
+      "price": 35.0,
+      "expiry_date": "2027-12-31"
+    },
+    {
+      "medicine_id": 22.0,
+      "medicine_name": "Pantoprazole 40mg",
+      "stock": 160.0,
+      "price": 70.0,
+      "expiry_date": "2027-05-31"
+    },
+    {
+      "medicine_id": 23.0,
+      "medicine_name": "Losartan 50mg",
+      "stock": 130.0,
+      "price": 120.0,
+      "expiry_date": "2027-08-31"
+    },
+    {
+      "medicine_id": 24.0,
+      "medicine_name": "Atorvastatin 10mg",
+      "stock": 110.0,
+      "price": 140.0,
+      "expiry_date": "2027-09-30"
+    },
+    {
+      "medicine_id": 25.0,
+      "medicine_name": "Salbutamol Inhaler",
+      "stock": 60.0,
+      "price": 280.0,
+      "expiry_date": "2027-03-31"
+    },
+    {
+      "medicine_id": 26.0,
+      "medicine_name": "Bandage Roll",
+      "stock": 500.0,
+      "price": 40.0,
+      "expiry_date": "2028-01-31"
+    },
+    {
+      "medicine_id": 27.0,
+      "medicine_name": "Glucose Bottle",
+      "stock": 75.0,
+      "price": 90.0,
+      "expiry_date": "2027-01-31"
+    },
+    {
+      "medicine_id": 28.0,
+      "medicine_name": "Ciprofloxacin 500mg",
+      "stock": 140.0,
+      "price": 160.0,
+      "expiry_date": "2027-06-30"
+    },
+    {
+      "medicine_id": 29.0,
+      "medicine_name": "Doxycycline 100mg",
+      "stock": 110.0,
+      "price": 90.0,
+      "expiry_date": "2027-05-31"
+    },
+    {
+      "medicine_id": 30.0,
+      "medicine_name": "Prednisolone 10mg",
+      "stock": 85.0,
+      "price": 75.0,
+      "expiry_date": "2027-04-30"
+    },
+    {
+      "medicine_id": 31.0,
+      "medicine_name": "Gabapentin 300mg",
+      "stock": 95.0,
+      "price": 210.0,
+      "expiry_date": "2027-08-31"
+    },
+    {
+      "medicine_id": 32.0,
+      "medicine_name": "Tramadol 50mg",
+      "stock": 70.0,
+      "price": 130.0,
+      "expiry_date": "2027-03-31"
+    },
+    {
+      "medicine_id": 33.0,
+      "medicine_name": "Diclofenac Gel",
+      "stock": 160.0,
+      "price": 85.0,
+      "expiry_date": "2027-11-30"
+    },
+    {
+      "medicine_id": 34.0,
+      "medicine_name": "Betadine Solution",
+      "stock": 200.0,
+      "price": 65.0,
+      "expiry_date": "2027-12-31"
+    },
+    {
+      "medicine_id": 35.0,
+      "medicine_name": "Hydrogen Peroxide",
+      "stock": 180.0,
+      "price": 50.0,
+      "expiry_date": "2027-10-31"
+    },
+    {
+      "medicine_id": 36.0,
+      "medicine_name": "Surgical Gloves (Pair)",
+      "stock": 1000.0,
+      "price": 20.0,
+      "expiry_date": "2028-06-30"
+    },
+    {
+      "medicine_id": 37.0,
+      "medicine_name": "Face Mask N95",
+      "stock": 800.0,
+      "price": 35.0,
+      "expiry_date": "2028-03-31"
+    },
+    {
+      "medicine_id": 38.0,
+      "medicine_name": "Hand Sanitizer 500ml",
+      "stock": 250.0,
+      "price": 180.0,
+      "expiry_date": "2027-09-30"
+    },
+    {
+      "medicine_id": 39.0,
+      "medicine_name": "Calcium Tablets",
+      "stock": 300.0,
+      "price": 150.0,
+      "expiry_date": "2027-07-31"
+    },
+    {
+      "medicine_id": 40.0,
+      "medicine_name": "Iron Tablets",
+      "stock": 280.0,
+      "price": 100.0,
+      "expiry_date": "2027-06-30"
+    },
+    {
+      "medicine_id": 41.0,
+      "medicine_name": "Multivitamin Tablets",
+      "stock": 350.0,
+      "price": 220.0,
+      "expiry_date": "2027-12-31"
+    },
+    {
+      "medicine_id": 42.0,
+      "medicine_name": "Folic Acid 5mg",
+      "stock": 220.0,
+      "price": 40.0,
+      "expiry_date": "2027-05-31"
+    },
+    {
+      "medicine_id": 43.0,
+      "medicine_name": "Levothyroxine 50mcg",
+      "stock": 130.0,
+      "price": 95.0,
+      "expiry_date": "2027-04-30"
+    },
+    {
+      "medicine_id": 44.0,
+      "medicine_name": "Montelukast 10mg",
+      "stock": 145.0,
+      "price": 175.0,
+      "expiry_date": "2027-08-31"
+    },
+    {
+      "medicine_id": 45.0,
+      "medicine_name": "Domperidone 10mg",
+      "stock": 190.0,
+      "price": 55.0,
+      "expiry_date": "2027-03-31"
+    },
+    {
+      "medicine_id": 46.0,
+      "medicine_name": "Loperamide 2mg",
+      "stock": 120.0,
+      "price": 45.0,
+      "expiry_date": "2027-02-28"
+    },
+    {
+      "medicine_id": 47.0,
+      "medicine_name": "Eye Drops",
+      "stock": 90.0,
+      "price": 85.0,
+      "expiry_date": "2027-01-31"
+    },
+    {
+      "medicine_id": 48.0,
+      "medicine_name": "Ear Drops",
+      "stock": 75.0,
+      "price": 70.0,
+      "expiry_date": "2027-01-31"
+    },
+    {
+      "medicine_id": 49.0,
+      "medicine_name": "Antifungal Cream",
+      "stock": 105.0,
+      "price": 125.0,
+      "expiry_date": "2027-06-30"
+    },
+    {
+      "medicine_id": 50.0,
+      "medicine_name": "Burn Cream",
+      "stock": 65.0,
+      "price": 115.0,
+      "expiry_date": "2027-05-31"
+    },
+    {
+      "medicine_id": 51.0,
+      "medicine_name": "Cotton Roll 500g",
+      "stock": 400.0,
+      "price": 90.0,
+      "expiry_date": "2028-01-31"
+    },
+    {
+      "medicine_id": 52.0,
+      "medicine_name": "Syringe 5ml",
+      "stock": 1500.0,
+      "price": 10.0,
+      "expiry_date": "2028-12-31"
+    }
+  ],
+  "billing": [
+    {
+      "bill_id": 1.0,
+      "patient_id": 1.0,
+      "total_amount": 1500.0,
+      "paid_amount": 1500.0,
+      "bill_date": "2026-12-18",
+      "payment_status": "Paid"
+    },
+    {
+      "bill_id": 2.0,
+      "patient_id": 10.0,
+      "total_amount": 50000.0,
+      "paid_amount": 200000.0,
+      "bill_date": "2026-12-18",
+      "payment_status": "Paid"
+    }
+  ]
+}
