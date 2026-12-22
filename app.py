@@ -166,7 +166,7 @@ elif menu == "🧑 Patients":
             run_query("DELETE FROM patients WHERE patient_id=%s",(pid,)); st.warning("Deleted!")
 
 # DOCTORS
-elif menu == "👨‍⚕️ Doctors":
+elif "Doctors" in menu:
     st.title("👨‍⚕️ Doctor Management")
     tab1, tab2, tab3 = st.tabs(["➕ Add Doctor", "👀 View & 🔍 Search", "✏️ Update / 🗑️ Delete"])
     with tab1:
