@@ -104,17 +104,17 @@ if menu == "📊 Dashboard":
     total_patients = fetch_data("SELECT COUNT(*) as c FROM patients")[0]['c']
     admitted = fetch_data("SELECT COUNT(*) as c FROM patients WHERE status='Admitted'")[0]['c']
     total_doctors = fetch_data("SELECT COUNT(*) as c FROM doctors")[0]['c']
-    today_app = fetch_data("SELECT COUNT(*) as c FROM appointments WHERE appointment_date=CURDATE()")[0]['c']
+    today_app = fetch_data("SELECT COUNT(*) as c FROM appointments")[0]['c']
     revenue = fetch_data("SELECT IFNULL(SUM(paid_amount),0) as s FROM billing")[0]['s']
     low_stock = fetch_data("SELECT COUNT(*) as c FROM pharmacy WHERE stock < 10")[0]['c']
     col1, col2, col3 = st.columns(3)
     with col1: st.markdown(f'<div class="card blue"><h3>🧑 TOTAL PATIENTS</h3><h1>{total_patients}</h1><p>{admitted} Currently Admitted</p></div>', unsafe_allow_html=True)
     with col2: st.markdown(f'<div class="card teal"><h3>👨‍⚕️ TOTAL DOCTORS</h3><h1>{total_doctors}</h1><p>Available Specialists</p></div>', unsafe_allow_html=True)
-    with col3: st.markdown(f'<div class="card orange"><h3>📅 TODAY APPOINTMENTS</h3><h1>{today_app}</h1><p>Scheduled for Today</p></div>', unsafe_allow_html=True)
+    with col3: st.markdown(f'<div class="card orange"><h3>📅 TOTAL APPOINTMENTS</h3><h1>{today_app}</h1><p>Scheduled for Today</p></div>', unsafe_allow_html=True)
     st.markdown("<br>", unsafe_allow_html=True)
     col4, col5, col6 = st.columns(3)
     with col4: st.markdown(f'<div class="card green"><h3>💰 TOTAL REVENUE</h3><h1>₹{revenue:,.0f}</h1><p>Collected Amount</p></div>', unsafe_allow_html=True)
-    with col5: st.markdown(f'<div class="card purple"><h3>💉 PHARMACY ALERT</h3><h1>{low_stock}</h1><p>Medicines Low in Stock</p></div>', unsafe_allow_html=True)
+    with col5: st.markdown(f'<div class="card purple"><h3>💉 TOTAL MEDICINES</h3><h1>{low_stock}</h1><p>Medicines Low in Stock</p></div>', unsafe_allow_html=True)
     with col6: st.markdown(f'<div class="card pink"><h3>🏥 HOSPITAL STATUS</h3><h1>Active</h1><p>All Departments Open</p></div>', unsafe_allow_html=True)
     st.markdown("---")
     col_a, col_b = st.columns(2)
