@@ -106,7 +106,7 @@ if menu == "📊 Dashboard":
     total_doctors = fetch_data("SELECT COUNT(*) as c FROM doctors")[0]['c']
     today_app = fetch_data("SELECT COUNT(*) as c FROM appointments")[0]['c']
     revenue = fetch_data("SELECT IFNULL(SUM(paid_amount),0) as s FROM billing")[0]['s']
-    low_stock = fetch_data("SELECT COUNT(*) as c FROM pharmacy WHERE stock < 10")[0]['c']
+    low_stock = fetch_data("SELECT COUNT(*) as c FROM pharmacy")[0]['c']
     col1, col2, col3 = st.columns(3)
     with col1: st.markdown(f'<div class="card blue"><h3>🧑 TOTAL PATIENTS</h3><h1>{total_patients}</h1><p>{admitted} Currently Admitted</p></div>', unsafe_allow_html=True)
     with col2: st.markdown(f'<div class="card teal"><h3>👨‍⚕️ TOTAL DOCTORS</h3><h1>{total_doctors}</h1><p>Available Specialists</p></div>', unsafe_allow_html=True)
